@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro / Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h2>Registro de Usuario / User Registration</h2>
+    <p class="subtitle">Educational Management Platform</p>
+    <form id="registroForm">
+      <div class="form-group">
+        <label>Nombre / Name:</label>
+        <input type="text" id="nombre" placeholder="Juan Pérez / John Doe" required>
+      </div>
+
+      <div class="form-group">
+        <label>Correo institucional / Institutional Email:</label>
+        <input type="email" id="correo" placeholder="ejemplo@colegio.edu / example@school.edu" required>
+      </div>
+
+      <div class="form-group">
+        <label>Usuario / Username:</label>
+        <input type="text" id="usuario" placeholder="usuario123 / user123" required>
+      </div>
+
+      <div class="form-group">
+        <label>Contraseña / Password:</label>
+        <input type="password" id="password" placeholder="********" required>
+      </div>
+
+      <div class="form-group">
+        <label>Curso / Materia / Course / Subject:</label>
+        <select id="curso" required>
+          <option value="">Selecciona curso / Select course</option>
+          <option value="Matematicas">Matemáticas / Math</option>
+          <option value="Ingles">Inglés / English</option>
+          <option value="Programacion">Programación / Programming</option>
+          <option value="Historia">Historia / History</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Registrar / Register</button>
+    </form>
+    <p class="redirect">¿Ya tienes cuenta? / Already have an account? <a href="login.html">Inicia sesión / Login</a></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

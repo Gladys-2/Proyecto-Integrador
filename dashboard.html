@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Plataforma Educativa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card dashboard-card">
+    <h2>Usuarios Registrados</h2>
+    <p class="subtitle">Registered Users</p>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Correo</th>
+            <th>Usuario</th>
+            <th>Curso</th>
+          </tr>
+        </thead>
+        <tbody id="tablaUsuarios">
+          <!-- Aquí se llenan los usuarios desde JS -->
+        </tbody>
+      </table>
+    </div>
+
+    <button id="logoutBtn" class="btn" style="margin-top:15px;">Cerrar sesión / Logout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
